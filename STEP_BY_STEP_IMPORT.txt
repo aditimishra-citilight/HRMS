@@ -1,0 +1,61 @@
+========================================
+STEP-BY-STEP DATABASE IMPORT GUIDE
+========================================
+
+STEP 1: START MYSQL FIRST (IMPORTANT!)
+--------------------------------------
+1. Open XAMPP Control Panel
+2. Find "MySQL" in the list
+3. Click the "Start" button next to MySQL
+4. Wait until it shows "Running" (green color) and port "3306"
+5. If MySQL is already running, skip to Step 2
+
+STEP 2: RUN THE IMPORT SCRIPT
+-------------------------------
+You have 2 options:
+
+OPTION A: Double-Click (EASIEST)
+1. Open File Explorer (Windows Key + E)
+2. Navigate to: C:\xampp\htdocs\TrueHRM
+3. Find the file: IMPORT_NOW.bat
+4. Double-click it
+5. A black window will open and run automatically
+6. Wait for "SUCCESS!" message
+
+OPTION B: Command Prompt
+1. Press Windows Key + R
+2. Type: cmd
+3. Press Enter
+4. Type this command and press Enter:
+   cd C:\xampp\htdocs\TrueHRM
+5. Type this command and press Enter:
+   IMPORT_NOW.bat
+6. Wait for completion
+
+IMPORTANT: Use Command Prompt (cmd), NOT PowerShell!
+
+STEP 3: VERIFY IT WORKED
+-------------------------
+1. Open browser: http://localhost/phpmyadmin
+2. Click "aatapaha_saashrm" in left sidebar
+3. You should see many tables
+4. If you see tables = SUCCESS!
+
+STEP 4: TEST APPLICATION
+------------------------
+1. Open browser: http://localhost/TrueHRM
+2. Application should load!
+
+========================================
+TROUBLESHOOTING
+========================================
+
+If MySQL won't start:
+- Click "Logs" button next to MySQL in XAMPP
+- Check for error messages
+- Try stopping and starting again
+
+If import fails:
+- Make sure MySQL is running (green in XAMPP)
+- Make sure you're in correct folder
+- Check error message in the black window

@@ -1,0 +1,1 @@
+For Upload In Server Just upload the Zip file by the name of software.zip follow docs folder for docouments 

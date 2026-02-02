@@ -1,0 +1,62 @@
+<?php 
+ 
+
+  return [
+
+    'daily_attendance' => 'Daily Attendance',
+    'date' => 'Date',
+    'in_time' => 'In Time',
+    'out_time' => 'Out Time',
+    'working_time' => 'Working Time',
+    'late' => 'Late',
+    'late_time' => 'Late Time',
+    'over_time' => 'Over Time',
+    'my_attendance_report' => 'My Attendance Report',
+    'total_working_days' => 'Total Working days',
+    'total_present' => 'Total Present',
+    'total_absence' => 'Total Absence',
+    'total_leave' => 'Total Leave',
+    'total_late' => 'Total Late',
+    'expected_working_hour' => 'Expected Working Hour',
+    'actual_working_hour' => 'Actual Working Hour',
+    'over_time' => 'Over Time',
+	'location' => 'Location',
+    'deficiency' => 'Deficiency',
+    'attendance_summary_report' => 'Attendance Summary Report',
+    'attendance_total_summary_report' => 'Attendance Total Summary Report',
+    'day_of_worked' => 'Day worked',
+    'gov_day_work' => 'Gov. Day Worked',
+    'earn_leave' => 'Earn Leave',
+    'employee_attendance' => 'Employee Attendance',
+    'department' => 'Department',
+    'miss_punch_attendance'=>'Miss Punch Attendance',
+    'miss_punch_date'=>'Miss Punch Date',
+    'miss_punch_type'=>'Miss Punch Type',
+    'miss_punch_request'=>'Request Date',
+    'miss_punch_time'=>'Miss Punch Time',
+    'approve_status'=>'Approve',
+    'reject_status'=>'Reject',
+    'add_miss_punch'=>'Add Miss punch',
+
+    // added later 
+    'outdoor_attendance'=>'Outdoor Duty',
+    'outdoor_date'=>'Outdoor Date',
+    'outdoor_type'=>'Outdoor Location',
+    'outdoor_request'=>'Request Date',
+    'outdoor_time'=>'Outdoor Time',
+    'approve_status'=>'Approve',
+    'reject_status'=>'Reject',
+    'add_outdoor'=>'Add Outdoor',
+    'monthly_attendance_report' => 'Monthly Attendance Report',
+    'add_selife_attendance'=>"Add Selife Employee",
+    'selife_attendance'=>"Selife Attendance",
+    'update_selife_attendance'=>"Edit Selife Attendance",
+    'attendance_selfie'=>"Attendance Selfie",
+    'total_miss_punch'=>'Total Miss punch',
+    'total_extra_punch'=>'Total Extra days',
+    'total_leaves'=>'Approved Leave',
+    'total_paid'=>'Total Paid Days',
+    'payroll_Company'=>'Company'
+  ];
+
+?>

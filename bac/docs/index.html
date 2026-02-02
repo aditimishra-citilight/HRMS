@@ -1,0 +1,566 @@
+<!doctype html>
+<!--[if IE 6 ]><html lang="en-us" class="ie6"> <![endif]-->
+<!--[if IE 7 ]><html lang="en-us" class="ie7"> <![endif]-->
+<!--[if IE 8 ]><html lang="en-us" class="ie8"> <![endif]-->
+<!--[if (gt IE 7)|!(IE)]><!-->
+<html lang="en-us">
+<!--<![endif]-->
+<head>
+    <meta charset="utf-8">
+    <title>Royex | A HR Payroll Management Application</title>
+    <link rel="icon"  href="assets/royex.png">
+    <meta name="description" content="Royex Human Resource and Payroll Management Application">
+    <meta name="keyword" content="Royex,HR Software,HR Payroll Mangement Software,Payroll Software,HR & Payroll,Royex Software">
+    <meta name="author" content="iglyphic">
+    <meta name="copyright" content="iglyphic">
+    <meta name="generator" content="Documenter v1.6 http://rxa.li/documenter">
+    <meta name="date" content="2019-05-17 00:00:00+06:00">
+
+    <link rel="stylesheet" href="css/doc_style.css" media="all">
+
+    <script src="js/jquery.1.6.4.js"></script>
+    <script src="js/jquery.scrollTo-1.4.2-min.js"></script>
+    <script src="js/jquery.easing.js"></script>
+
+    <script>
+        document.createElement('section');
+        var duration = 500,
+        easing = 'swing';
+    </script>
+    <script src="js/script.js"></script>
+
+    <style>
+        html {
+            background-color: #FFFFFF;
+            color: #383838;
+        }
+
+        ::-moz-selection {
+            background: #444444;
+            color: #DDDDDD;
+        }
+
+        ::selection {
+            background: #444444;
+            color: #DDDDDD;
+        }
+
+      /*  #documenter_sidebar #documenter_logo {
+            background: url(css/img/fav.png) no-repeat 45% 45%;
+            }*/
+
+            a {
+                color: #0000FF;
+            }
+
+            hr {
+                border-top: 1px solid #EBEBEB;
+                border-bottom: 1px solid #FFFFFF;
+            }
+
+            #documenter_sidebar,
+            #documenter_sidebar ol a {
+                background-color: #DDDDDD;
+                color: #222222;
+            }
+
+            #documenter_sidebar ol a {
+                -webkit-text-shadow: 1px 1px 0px #EEEEEE;
+                -moz-text-shadow: 1px 1px 0px #EEEEEE;
+                text-shadow: 1px 1px 0px #EEEEEE;
+            }
+
+            #documenter_sidebar ol {
+                border-top: 1px solid #AAAAAA;
+            }
+
+            #documenter_sidebar ol a {
+                border-top: 1px solid #EEEEEE;
+                border-bottom: 1px solid #AAAAAA;
+                color: #444444;
+            }
+
+            #documenter_sidebar ol a:hover {
+                background: #444444;
+                color: #DDDDDD;
+                border-top: 1px solid #444444;
+            }
+
+            #documenter_sidebar ol a.current {
+                background: #444444;
+                color: #DDDDDD;
+                border-top: 1px solid #444444;
+            }
+
+            #documenter_copyright {
+                display: block !important;
+                visibility: visible !important;
+            }
+
+            .alert {
+                padding: 15px;
+                background-color: #f44336;
+                color: white;
+                opacity: 0.85;
+                transition: opacity 0.6s;
+                margin-bottom: 10px;
+            }
+
+            .alert.success {
+                background-color: #4CAF50;
+            }
+            .list_ul ul{
+
+                margin-left: 20px;
+
+            }   
+
+            .list_ul li span{
+
+                font-weight: bold !important;
+
+            }   
+
+            .list_ul ul ul{
+
+                margin-left: 20px;
+
+            }
+        </style>
+    </head>
+
+    <body>
+        <div id="documenter_sidebar">
+            <a href="#documenter_cover" id="documenter_logo"><img style="width: 140px;margin-left: 20px;" src="assets/royex.png"></a>
+            <ol id="documenter_nav">
+                <li>
+                    <a class="current" href="#documenter_cover">Start</a>
+                </li>
+   <!--          <li>
+                <a href="#whats_new">What's new on 4.3</a>
+            </li> -->
+            <li>
+                <a href="#app_feature">App Feature</a>
+            </li>
+            <li>
+                <a href="#how_to_setup_videos">How to Setup(Videos)</a>
+            </li>
+
+            <li>
+                <a href="#how_to_setup_backend">How to Upload & Setup</a>
+            </li>
+
+            <li>
+                <a href="#api_attendance">Getting Attendance From Machine</a>
+            </li>
+
+            <li>
+                <a href="#project_description">Technical Description</a>
+            </li>
+            <li>
+                <a href="#template_settings">Project File Structure</a>
+            </li>
+
+        </ol>
+        <div id="documenter_copyright">Copyright iGlyphic <span id="year"></span>
+            <br> made with the
+            <a href="http://rxa.li/documenter">Documenter v1.6</a>
+        </div>
+    </div>
+    <div id="documenter_content">
+        <section id="documenter_cover">
+            <h1>Royex</h1>
+            <h2>Version:2.0</h2>
+            <hr>
+            <ul>
+                <li>Created: 19/09/2019</li>
+                <li>latest Update: 20/01/2020</li>
+                <li>By: iGlyphic</li>
+                <li>
+                    <a href=""></a>
+                </li>
+                <li>Email:
+                    <a href="mailto:94shakha.18@gmail.com">94shakha.18@gmail.com</a>
+                </li>
+                <li>For Bug, Pre-sale Questions, Feedback &amp; Suggestion send Email:
+                    <a href="mailto:94shakha.18@gmail.com">94shakha.18@gmail.com</a> with Subject "Codecanyon Royex"
+                </li>
+            </ul>
+        </section>
+
+        <p style="clear: both;">&nbsp;</p>
+
+        <section id="app_feature">
+            <h3>Royex Application <strong style="color: green">(Now It's Multi-Languale)</strong></h3>
+            <hr class="notop">
+            <p>Firstly, a huge thanks for purchasing this <strong>Royex</strong>, your support is truly appreciated!<br />
+            Royex  is a Open Source Human Resource and payroll management software. For maintaining HR & Payroll department of any company.</p>
+
+            <h5><strong>Royex Key Features</strong></br></h5>
+
+            <img src="assets/key_feature.jpg"  style="width: 50%" class="img-responsive">
+
+            <h5><strong>Full Features</strong></br></h5>
+            <ul class="list_ul">
+                <li style="font-weight: 400;"><span style="font-weight: 400;">Dashboard</span></li>
+                <li style="font-weight: 400;"><span style="font-weight: 400;">Administration&nbsp;</span></li>
+                <ul>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Role Management</span></li>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Changing Password</span></li>
+                </ul>
+                <li style="font-weight: 400;"><span style="font-weight: 400;">Employee Management</span></li>
+                <ul>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Department</span></li>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Designation</span></li>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Branch</span></li>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Employee Manage</span></li>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Warning</span></li>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Termination</span></li>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Promotion</span></li>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Employee Permanent</span></li>
+                </ul>
+                <li style="font-weight: 400;"><span style="font-weight: 400;">Leave Management</span></li>
+                <ul>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Setup</span></li>
+                    <ul>
+                        <li style="font-weight: 400;"><span style="font-weight: 400;">Manage Holiday</span></li>
+                        <li style="font-weight: 400;"><span style="font-weight: 400;">Public holiday</span></li>
+                        <li style="font-weight: 400;"><span style="font-weight: 400;">Weekly holiday</span></li>
+                        <li style="font-weight: 400;"><span style="font-weight: 400;">Leave type</span></li>
+                        <li style="font-weight: 400;"><span style="font-weight: 400;">Earn Leave configure</span></li>
+                    </ul>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Leave Application</span></li>
+                    <ul>
+                        <li style="font-weight: 400;"><span style="font-weight: 400;">Apply for leave</span></li>
+                        <li style="font-weight: 400;"><span style="font-weight: 400;">Public holiday</span></li>
+                    </ul>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Leave Application</span></li>
+                    <ul>
+                        <li style="font-weight: 400;"><span style="font-weight: 400;">Leave Report</span></li>
+                        <li style="font-weight: 400;"><span style="font-weight: 400;">Summary Report</span></li>
+                        <li style="font-weight: 400;"><span style="font-weight: 400;">My Leave Report</span></li>
+                    </ul>
+                </ul>
+            </ul>
+            <p>&nbsp;</p>
+            <ul class="list_ul">
+                <li style="font-weight: 400;"><span style="font-weight: 400;">Attendance</span></li>
+                <ul>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Setup</span></li>
+                    <ul>
+                        <li style="font-weight: 400;"><span style="font-weight: 400;">Manage Work Shift</span></li>
+                    </ul>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Report</span></li>
+                    <ul>
+                        <li style="font-weight: 400;"><span style="font-weight: 400;">Daily Attendance</span></li>
+                        <li style="font-weight: 400;"><span style="font-weight: 400;">Monthly Attendance&nbsp;</span></li>
+                        <li style="font-weight: 400;"><span style="font-weight: 400;">My Attendance Report</span></li>
+                        <li style="font-weight: 400;"><span style="font-weight: 400;">Summary Report&nbsp;</span></li>
+                    </ul>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Manual Attendance&nbsp;&nbsp;</span></li>
+                </ul>
+                <li style="font-weight: 400;"><span style="font-weight: 400;">Payroll</span></li>
+                <ul>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Setup</span></li>
+                    <ul>
+                        <li style="font-weight: 400;"><span style="font-weight: 400;">Tax Rule Setup</span></li>
+                        <li style="font-weight: 400;"><span style="font-weight: 400;">Late Configuration</span></li>
+                    </ul>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Allowance</span></li>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Deduction</span></li>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Monthly Pay Grade</span></li>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Hourly Pay Grade&nbsp;</span></li>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Salary Sheet Generation</span></li>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Report</span></li>
+                    <ul>
+                        <li style="font-weight: 400;"><span style="font-weight: 400;">Payment History</span></li>
+                        <li style="font-weight: 400;"><span style="font-weight: 400;">My Payroll</span></li>
+                    </ul>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Manage Work Hour</span></li>
+                    <ul>
+                        <li style="font-weight: 400;"><span style="font-weight: 400;">Approve Work Hour</span></li>
+                    </ul>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Manage Bonus</span></li>
+                    <ul>
+                        <li style="font-weight: 400;"><span style="font-weight: 400;">Bonus Setting</span></li>
+                        <li style="font-weight: 400;"><span style="font-weight: 400;">Generate Bonus</span></li>
+                    </ul>
+                </ul>
+            </ul>
+            <p><br /><br /><br /><br /></p>
+            <ul class="list_ul">
+                <li style="font-weight: 400;"><span style="font-weight: 400;">Performance</span></li>
+                <ul>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Performance Category</span></li>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Performance Criteria</span></li>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Report</span></li>
+                </ul>
+                <li style="font-weight: 400;"><span style="font-weight: 400;">Recruitment</span></li>
+                <ul>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Job Post&nbsp;</span></li>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Job Candidate</span></li>
+                </ul>
+                <li style="font-weight: 400;"><span style="font-weight: 400;">Training&nbsp;</span></li>
+                <ul>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Training Type</span></li>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Training List</span></li>
+                    <li style="font-weight: 400;"><span style="font-weight: 400;">Training Report</span></li>
+                </ul>
+                <li style="font-weight: 400;"><span style="font-weight: 400;">Award</span></li>
+                <li style="font-weight: 400;"><span style="font-weight: 400;">Notice board</span></li>
+                <li style="font-weight: 400;"><span style="font-weight: 400;">Setting</span></li>
+            </ul>
+
+        </section>
+
+        <section id="how_to_setup_videos">
+            <h3>How to Setup(Videos)</h3>
+            <hr class="notop">
+
+
+            <h6 class="biu">You Can See This Video Tutorial As a Reference for uploading into cpanel</h6>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/yg-1joTkkis" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
+    <!--         <h6 class="biu">How to use</h6>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/WUnXUTvEN_Y" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe> -->
+
+
+    </section>
+
+
+
+    <section id="how_to_setup_backend">
+        <h3>How to setup or Install</h3>
+        <hr class="notop">
+        <ul>
+            <li>1) Screenshot(Step 1): Login to your Cpanel/VPS/Hosting Panel, Create MySQL Database, Create New User &amp; Add/Grant user to the Database. You can follow this tutorial- <a href="https://www.youtube.com/embed/yg-1joTkkis" target="_blank">https://www.youtube.com/watch?v=qSdbNoW2f-c</a></li>
+            <li>2) Screenshot(Step 2): Go to PHPMyAdmin, select your newly created Database, go to import &amp; import "hrms.sql" from folder royex.zip unzip folder software.zip folders  folder spftware->db->hrms.sql</li>
+            <li>3) Now from the File Manager of your hosting go to the corresponding directory where you want to install Laravel Backend. You can use domain root, directory &amp; sub-domain too.</li>
+            <li>4) Use file from software.zip.</li>
+            <li>5) Upload software.zip on your domain or subdomain root, extract zip file on the corresponding directory(maybe some .htaccess configuration changing needed, depends on your hosting environment).</li>
+            <li>6) Screenshot(Step 3): Edit .env file from Laravel Root
+                <ul>
+                    <li>APP_NAME: Your Backend App name</li>
+                    <li>APP_URL: Root URL of your Backend App</li>
+                    <li>DB_HOST: Host of your Database(Usually 127.0.0.1 or localhost)</li>
+                    <li>DB_PORT: Port of your Database(Usually 3306)</li>
+                    <li>DB_DATABASE: Database Name</li>
+                    <li>DB_USERNAME: Username of your Database User</li>
+                    <li>DB_PASSWORD: Password of your Database User</li>
+                    <li>Make Sure You Have Selected PHP version above  5.6.4 </li>
+                </ul>
+            </li>
+        </ul>
+
+        <h6 class="biu">Step 1</h6>
+        <p>
+            <img alt="" src="assets/images/laravel_1.png" style="max-width: 100%; height: auto;">
+        </p>
+        <h6 class="biu">Step 2</h6>
+        <p>
+            <img alt="" src="assets/images/laravel4.JPG" style="max-width: 100%; height: auto;">
+        </p>
+        <h6 class="biu">Step 3</h6>
+        <p>
+            <img alt="" src="assets/images/env.PNG" style="max-width: 100%; height: auto;">
+        </p>
+        <hr>
+
+        <h3>How to use</h3>
+        <h5>Login with pre-defined access first.</h5>
+        <ul>
+            <li>User Name: admin</li>
+            <li>Password: 123</li>
+        </ul>
+        <hr class="notop">
+
+
+        <h6 class="biu">Dashboard</h6>
+        <p>In Dashboard Some features of application will show ... as like todays attendnance ,if have any notice then it will show,Birthday,Leave Application to you,Warning  etc.</p>  
+        <p>
+            <img alt="" src="assets/screenshot/dashboard.JPG" style="max-width: 100%; height: auto;">
+        </p>
+
+
+        <h6 class="biu">Role</h6>
+        <p>You Can Create Role For Different kind of user (don't delete super admin role from your application you can update the name !)</p>  
+        <p>
+            <img alt="" src="assets/screenshot/role.JPG" style="max-width: 100%; height: auto;">
+        </p>
+
+
+        <h6 class="biu">Role Permission</h6>
+        <p>Which Role of application will find which menu you can control it from here ( employee and admin will have same admin panel but based on there permission they will have specific menu which is permit to them )</p>  
+        <p>
+            <img alt="" src="assets/screenshot/permission.JPG" style="max-width: 100%; height: auto;">
+        </p>  
+
+        <h6 class="biu">Employee Manage</h6>
+        <p>Add edit delete employee are done from here . you have to set up Department
+            Designation
+            Branch before creating employee.During Creating employee if u select any supervisor he will find leave application of you and he will confirm or cancel it . Cool !.<strong style="color:red">(Remember Supervisor Will Have The Leave Application of those employee which is belongs To him..Supervisor will accept or decline there request)</strong></p>  
+            <p>
+                <img alt="" src="assets/screenshot/employee.JPG" style="max-width: 100%; height: auto;">
+            </p>    
+
+            <h6 class="biu">Employee Warning</h6>
+            <p>Admin can send warning to any employee.Employee will find the warning  notice into dashboard when he login his account</p>  
+            <p>
+                <img alt="" src="assets/screenshot/warning.JPG" style="max-width: 100%; height: auto;">
+            </p>      
+
+
+            <h6 class="biu">Employee Warning</h6>
+            <p>Admin can send warning to any employee.Employee will find the warning  notice into dashboard when he login his account</p>  
+            <p>
+                <img alt="" src="assets/screenshot/warning.JPG" style="max-width: 100%; height: auto;">
+            </p>
+            <hr>       
+
+
+            <h6 class="biu">Terminate</h6>
+            <p>Admin Can Terminate anyone from this module</p>  
+            <p>
+                <img alt="" src="assets/screenshot/terminate.JPG" style="max-width: 100%; height: auto;">
+            </p>
+            <hr>
+        </section>
+
+
+        <section id="api_attendance">
+            <h3>Getting Atendance From Api</h3>
+            <p>Remember For Getting Attendance Data from any kind of device make sure device Finger ID  or Face ID,or some others ID,  will have to be same with the employee Finger ID field during employee adding. </p>
+
+            <h4>U have to use the .htaccess file different for that in server u will provide a .example_htaccess you can use it replace of .htacess </h4>
+
+            <h4>You Have To Call The API by POST method <strong>https://your_application_domain/api/attendnance</strong> from your attendance device with a perameter finger_id and an optional in_out_time perameter which will current timestamps  if u don't give it the software will use the current time as in_out_time .. your first hit to the api will count as in time and last as out time . you can use <a href="https://www.getpostman.com/">postman</a> for test in our application</h4>
+
+
+            <h4>Here is a Sample PHP Request with curl (you can request from any paltform)</h4>
+
+            <code>
+            <pre>
+             <?php
+
+             $curl = curl_init();
+
+             curl_setopt_array($curl, array(
+             CURLOPT_URL => "http://http://hrms.limmexbd.com/api/attendnance?finger_id=4",
+             CURLOPT_RETURNTRANSFER => true,
+             CURLOPT_ENCODING => "",
+             CURLOPT_MAXREDIRS => 10,
+             CURLOPT_TIMEOUT => 0,
+             CURLOPT_FOLLOWLOCATION => true,
+             CURLOPT_HTTP_VERSION => CURL_HTTP_VERSION_1_1,
+             CURLOPT_CUSTOMREQUEST => "POST",
+             ));
+
+             $response = curl_exec($curl);
+
+             curl_close($curl);
+             echo $response;
+
+             ?>
+         </pre>
+
+         <p><strong>if request success the response will be <br>
+            {
+    "status": 202,
+    "message": "Employee attendnance updated"
+}</strong></p>
+         </code>
+
+
+
+
+     </section>
+
+
+
+
+     <section id="project_description">
+        <h3>Technical Description</h3><hr>
+
+        <h2>Technologies:</h2>
+        <p> Technologies: we build this application using php laravel framework ,javascript   and   Jquery ajax </p>
+
+        <h2>free Tools & Dependencies Used</h2>
+        <ul>
+            <li>
+                <strong>Admin BSB:</strong> Material Admin Panel</li>
+                <li>
+                    <strong>Flat Icon</strong></li>
+                    <li>
+                        <strong>Sweetalert</strong></li>
+                        <li>
+                            <strong>Toaster</strong></li>
+                            <li>
+                                <strong>Select2</strong></li>
+
+                            </ul>
+                            <br/>
+
+                        </section>
+
+                        <section id="template_settings">
+                            <h3>Project File Structure</h3>
+                            <hr class="notop">
+                            <h5>
+                                <strong>File Include</strong>
+                            </br>
+                        </h5>
+
+                        <ul class="list">
+                            <li>
+                                <strong>Royex</strong> -Important File Structure
+
+                            </li>
+                        </ul>
+                        <p>Royex</p>
+                        <p>&nbsp; - app</p>
+                        <p>&nbsp;&nbsp;&nbsp; - Http</p>
+                        <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Controllers</p>
+                        <p>&nbsp;&nbsp;&nbsp;&nbsp; - Middleware</p>
+                        <p>&nbsp;&nbsp;&nbsp;&nbsp; - helpers.php</p>
+                        <p>&nbsp;&nbsp;&nbsp;&nbsp; - Model</p>
+                        <p>- Config</p>
+                        <p>- public</p>
+                        <p>&nbsp;&nbsp; - js</p>
+                        <p>&nbsp;&nbsp;&nbsp;&nbsp; - all compiled js file</p>
+                        <p>&nbsp; - css</p>
+                        <p>- resource</p>
+                        <p>&nbsp;&nbsp; - View</p>
+
+                        <p>- route</p>
+                        <p>&nbsp;&nbsp; -web.php</p>
+                        <p>- .env</p>
+                        <p>- .htaccess</p>
+                        <p>- composer.json</p>
+                        <p>- index.php</p>
+                        <p>- package.json</p>
+                        <hr>
+
+                    </section>
+
+                    <p style="clear: both;">&nbsp;</p>
+
+                    <p>Once again, thank you so much for purchasing this Royex Full Application.
+                        <br>As I said at the beginning, We'd be glad to help you if you have any questions relating to this application. We I'll do our best to assist.</p>
+                        Thanks
+                        <h4>iGlyphic</h4>
+
+                    </div>
+                </body>
+
+                <script type="text/javascript">
+                    $(document).ready(function(){
+
+                     y = new Date();
+
+                     $('#year').text(y.getFullYear())
+
+                 })
+             </script>
+
+             </html>
