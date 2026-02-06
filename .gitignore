@@ -19,3 +19,4 @@ yarn-error.log
 public_html/app/test_hrm/.well-known.tar
 bac/hrm.zip
 bac/*.zip
+public_html/app/test_hrm/bac/hrm.zip
